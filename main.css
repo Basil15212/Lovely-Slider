@@ -1,0 +1,131 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #d5d5d5;
+}
+
+
+/* __________________________  */
+
+h1 {
+    text-align: center;
+    color: #009688;
+    font-weight: bold;
+    margin: 50px ;
+}
+
+
+.slider-container {
+    margin: 10px auto;
+    width: 800px;
+    height: 250px;
+    position: relative;
+}
+@media (max-width:767px ){
+    .slider-container {
+        width : 400px ;
+    }
+}
+.slider-container span {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    font-size: 180px;
+    font-weight: 900;
+
+    text-align: center;
+    transform: 1s;
+    z-index: 1;
+}
+.slider-container span.active {
+    opacity: 1;
+}
+.slider-container .slide-number {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background-color: rgba(0, 0,0, 0.6);
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 20px;
+    z-index: 2;
+    border-radius: 6px;
+}
+.slider-controles {
+    width: 800px;
+    margin: auto;
+    overflow: hidden;
+
+}
+@media (max-width:767px ){
+    .slider-controles {
+        width : 400px ;
+    }
+}
+.slider-controles .prev,
+.slider-controles .next {
+    background-color: #009688;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 5px;
+    user-select: none;
+    width: 20%;
+}
+.slider-controles .prev {
+    float: left;
+}
+.slider-controles .next {
+    float: right;
+}
+.slider-controles .prev.disabled,
+.slider-controles .next.disabled {
+    background-color:rgba(0, 150, 136, 0.5) ;
+    cursor: no-drop;
+}
+.slider-controles .indicator {
+    width: 60%;
+    float: left;
+}
+.slider-controles .indicator ul {
+    list-style: none;
+    margin: 0;
+    text-align: center;
+}
+.slider-controles .indicator ul li {
+    display: inline-block;
+    background-color: #f6f6f6;
+    color: #333;
+    font-weight: bold;
+    height: 28px;
+    width: 28px;
+    border-radius: 4px;
+    margin: 0 2px;
+    cursor: pointer;
+}
+/* @media (max-width:570px ){
+    .slider-controles .indicator ul li {
+        width: 10px;
+        height: 10px;
+        font-size: 10px;
+    }
+} */
+.slider-controles .indicator ul li.active {
+    background-color: #009688;
+    color: #fff;
+}
+
+h3 {
+    text-align: center;
+    font-weight: bold;
+    color: #009688;
+    margin: 30px;
+}
